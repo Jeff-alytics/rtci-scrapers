@@ -4,69 +4,6 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 12
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 17
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 34
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 242
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 19
-  },
-  {
-    "agency": "Glendale",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
     "month": 6,
     "offense": "Murder",
     "count": 0
