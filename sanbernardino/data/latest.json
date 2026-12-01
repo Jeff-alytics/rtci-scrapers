@@ -4,69 +4,6 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": 0
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 0
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 41
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 124
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": 53
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 252
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 86
-  },
-  {
-    "agency": "San Bernardino",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
     "month": 6,
     "offense": "Murder",
     "count": 0
