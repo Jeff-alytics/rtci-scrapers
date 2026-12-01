@@ -4,69 +4,6 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
-    "month": 5,
-    "offense": "Murder",
-    "count": -4
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Rape",
-    "count": 4
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Robbery",
-    "count": 11
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Aggravated Assault",
-    "count": 224
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Burglary",
-    "count": -162
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Theft",
-    "count": 177
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 5,
-    "offense": "Motor Vehicle Theft",
-    "count": 50
-  },
-  {
-    "agency": "Vallejo",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
     "month": 6,
     "offense": "Murder",
     "count": 5
