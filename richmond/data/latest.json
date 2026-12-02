@@ -94,6 +94,15 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
+    "month": 11,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 1,
     "offense": "Rape",
     "count": 11
@@ -178,6 +187,15 @@
     "month": 10,
     "offense": "Rape",
     "count": 12
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Rape",
+    "count": 16
   },
   {
     "agency": "Richmond",
@@ -274,6 +292,15 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
+    "month": 11,
+    "offense": "Robbery",
+    "count": 15
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 1,
     "offense": "Aggravated Assault",
     "count": 70
@@ -358,6 +385,15 @@
     "month": 10,
     "offense": "Aggravated Assault",
     "count": 86
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Aggravated Assault",
+    "count": 60
   },
   {
     "agency": "Richmond",
@@ -454,6 +490,15 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
+    "month": 11,
+    "offense": "Burglary",
+    "count": 42
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 1,
     "offense": "Theft",
     "count": 145
@@ -544,6 +589,15 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
+    "month": 11,
+    "offense": "Theft",
+    "count": 139
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
     "month": 1,
     "offense": "Motor Vehicle Theft",
     "count": 96
@@ -628,5 +682,14 @@
     "month": 10,
     "offense": "Motor Vehicle Theft",
     "count": 59
+  },
+  {
+    "agency": "Richmond",
+    "state": "CA",
+    "type": "City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Motor Vehicle Theft",
+    "count": 43
   }
 ]
