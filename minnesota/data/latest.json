@@ -186,7 +186,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 71
+    "count": 70
   },
   {
     "agency": "Apple Valley",
@@ -213,7 +213,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Apple Valley",
@@ -2912,6 +2912,15 @@
     "type": "City",
     "year": 2026,
     "month": 6,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
+  },
+  {
+    "agency": "Eagan",
+    "state": "MN",
+    "type": "City",
+    "year": 2026,
+    "month": 6,
     "offense": "Rape",
     "count": 1
   },
@@ -3003,7 +3012,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 67
+    "count": 68
   },
   {
     "agency": "Eagan",
@@ -3012,7 +3021,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 2
+    "count": 3
   },
   {
     "agency": "Eagan",
@@ -3048,7 +3057,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 71
+    "count": 72
   },
   {
     "agency": "Eagan",
@@ -3066,7 +3075,16 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 5
+    "count": 7
+  },
+  {
+    "agency": "Eagan",
+    "state": "MN",
+    "type": "City",
+    "year": 2026,
+    "month": 10,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
   },
   {
     "agency": "Eagan",
@@ -3075,7 +3093,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 70
+    "count": 73
   },
   {
     "agency": "Eden Prairie",
@@ -4182,7 +4200,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 73
+    "count": 72
   },
   {
     "agency": "Maple Grove",
@@ -4956,7 +4974,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1045
+    "count": 1046
   },
   {
     "agency": "Minnetonka",
