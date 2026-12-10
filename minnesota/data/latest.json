@@ -2562,7 +2562,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 6
+    "count": 8
   },
   {
     "agency": "Duluth",
@@ -2616,7 +2616,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 7
+    "count": 8
   },
   {
     "agency": "Duluth",
@@ -2652,7 +2652,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 9
+    "count": 8
   },
   {
     "agency": "Duluth",
@@ -2688,7 +2688,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 167
+    "count": 169
   },
   {
     "agency": "Duluth",
@@ -2706,7 +2706,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 17
+    "count": 18
   },
   {
     "agency": "Duluth",
@@ -2724,7 +2724,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Rape",
-    "count": 3
+    "count": 4
   },
   {
     "agency": "Duluth",
@@ -2742,7 +2742,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 167
+    "count": 177
   },
   {
     "agency": "Eagan",
@@ -3102,7 +3102,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 75
+    "count": 74
   },
   {
     "agency": "Eden Prairie",
@@ -4209,7 +4209,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 72
+    "count": 73
   },
   {
     "agency": "Maple Grove",
@@ -4920,7 +4920,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1136
+    "count": 1137
   },
   {
     "agency": "Minneapolis",
@@ -6045,7 +6045,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 89
+    "count": 91
   },
   {
     "agency": "St. Cloud",
@@ -6603,7 +6603,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 466
+    "count": 467
   },
   {
     "agency": "St. Paul",
