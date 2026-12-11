@@ -25,14 +25,14 @@
     "year": 2026,
     "month": 4,
     "offense": "Murder",
-    "count": 22
+    "count": 23
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 5,
     "offense": "Murder",
-    "count": 27
+    "count": 30
   },
   {
     "agency": "New York City",
@@ -46,7 +46,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Murder",
-    "count": 23
+    "count": 24
   },
   {
     "agency": "New York City",
@@ -67,35 +67,42 @@
     "year": 2026,
     "month": 10,
     "offense": "Murder",
-    "count": 18
+    "count": 20
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Murder",
+    "count": 19
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 1,
     "offense": "Rape",
-    "count": 169
+    "count": 167
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 2,
     "offense": "Rape",
-    "count": 169
+    "count": 166
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 3,
     "offense": "Rape",
-    "count": 193
+    "count": 191
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 4,
     "offense": "Rape",
-    "count": 191
+    "count": 189
   },
   {
     "agency": "New York City",
@@ -116,21 +123,21 @@
     "year": 2026,
     "month": 7,
     "offense": "Rape",
-    "count": 185
+    "count": 181
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Rape",
-    "count": 169
+    "count": 166
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Rape",
-    "count": 168
+    "count": 169
   },
   {
     "agency": "New York City",
@@ -138,6 +145,13 @@
     "month": 10,
     "offense": "Rape",
     "count": 177
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Rape",
+    "count": 173
   },
   {
     "agency": "New York City",
@@ -158,7 +172,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Robbery",
-    "count": 1022
+    "count": 1023
   },
   {
     "agency": "New York City",
@@ -186,28 +200,35 @@
     "year": 2026,
     "month": 7,
     "offense": "Robbery",
-    "count": 1268
+    "count": 1271
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Robbery",
-    "count": 1244
+    "count": 1246
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Robbery",
-    "count": 1164
+    "count": 1170
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 10,
     "offense": "Robbery",
-    "count": 1150
+    "count": 1181
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Robbery",
+    "count": 1059
   },
   {
     "agency": "New York City",
@@ -228,14 +249,14 @@
     "year": 2026,
     "month": 3,
     "offense": "Aggravated Assault",
-    "count": 2528
+    "count": 2529
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 4,
     "offense": "Aggravated Assault",
-    "count": 2518
+    "count": 2519
   },
   {
     "agency": "New York City",
@@ -256,28 +277,35 @@
     "year": 2026,
     "month": 7,
     "offense": "Aggravated Assault",
-    "count": 2650
+    "count": 2655
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Aggravated Assault",
-    "count": 2781
+    "count": 2801
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Aggravated Assault",
-    "count": 2516
+    "count": 2530
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 10,
     "offense": "Aggravated Assault",
-    "count": 2552
+    "count": 2654
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Aggravated Assault",
+    "count": 2435
   },
   {
     "agency": "New York City",
@@ -305,7 +333,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Burglary",
-    "count": 899
+    "count": 900
   },
   {
     "agency": "New York City",
@@ -326,28 +354,35 @@
     "year": 2026,
     "month": 7,
     "offense": "Burglary",
-    "count": 969
+    "count": 979
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 997
+    "count": 1001
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Burglary",
-    "count": 980
+    "count": 993
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 891
+    "count": 941
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Burglary",
+    "count": 929
   },
   {
     "agency": "New York City",
@@ -361,70 +396,77 @@
     "year": 2026,
     "month": 2,
     "offense": "Theft",
-    "count": 3116
+    "count": 3117
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 3,
     "offense": "Theft",
-    "count": 3798
+    "count": 3800
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 3815
+    "count": 3817
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 3726
+    "count": 3728
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 3940
+    "count": 3942
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 4044
+    "count": 4097
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 4168
+    "count": 4252
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 3951
+    "count": 3993
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 3866
+    "count": 3908
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Theft",
+    "count": 3566
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 1,
     "offense": "Motor Vehicle Theft",
-    "count": 863
+    "count": 862
   },
   {
     "agency": "New York City",
@@ -438,7 +480,7 @@
     "year": 2026,
     "month": 3,
     "offense": "Motor Vehicle Theft",
-    "count": 1045
+    "count": 1047
   },
   {
     "agency": "New York City",
@@ -452,41 +494,48 @@
     "year": 2026,
     "month": 5,
     "offense": "Motor Vehicle Theft",
-    "count": 1079
+    "count": 1081
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
-    "count": 1107
+    "count": 1108
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 7,
     "offense": "Motor Vehicle Theft",
-    "count": 1071
+    "count": 1079
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 8,
     "offense": "Motor Vehicle Theft",
-    "count": 1147
+    "count": 1150
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 9,
     "offense": "Motor Vehicle Theft",
-    "count": 1026
+    "count": 1036
   },
   {
     "agency": "New York City",
     "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 1115
+    "count": 1119
+  },
+  {
+    "agency": "New York City",
+    "year": 2026,
+    "month": 11,
+    "offense": "Motor Vehicle Theft",
+    "count": 1041
   }
 ]
