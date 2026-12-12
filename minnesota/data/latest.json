@@ -1914,7 +1914,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 80
+    "count": 81
   },
   {
     "agency": "Burnsville",
@@ -3093,7 +3093,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Motor Vehicle Theft",
-    "count": 1
+    "count": 2
   },
   {
     "agency": "Eagan",
@@ -3102,7 +3102,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 74
+    "count": 78
   },
   {
     "agency": "Eden Prairie",
@@ -4605,7 +4605,7 @@
     "year": 2026,
     "month": 4,
     "offense": "Theft",
-    "count": 1023
+    "count": 1024
   },
   {
     "agency": "Minneapolis",
@@ -4920,7 +4920,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1137
+    "count": 1138
   },
   {
     "agency": "Minneapolis",
@@ -4938,7 +4938,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 206
+    "count": 208
   },
   {
     "agency": "Minneapolis",
@@ -4983,7 +4983,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1049
+    "count": 1050
   },
   {
     "agency": "Minnetonka",
@@ -7323,7 +7323,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 67
+    "count": 68
   },
   {
     "agency": "Wright",
