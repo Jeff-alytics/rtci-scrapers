@@ -51,7 +51,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 1200
+    "count": 1206
   },
   {
     "agency": "San Francisco",
@@ -105,7 +105,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Burglary",
-    "count": 297
+    "count": 298
   },
   {
     "agency": "San Francisco",
@@ -114,7 +114,7 @@
     "year": 2026,
     "month": 8,
     "offense": "Theft",
-    "count": 1369
+    "count": 1372
   },
   {
     "agency": "San Francisco",
@@ -177,7 +177,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 1278
+    "count": 1285
   },
   {
     "agency": "San Francisco",
@@ -240,7 +240,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1251
+    "count": 1272
   },
   {
     "agency": "San Francisco",
@@ -285,7 +285,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Aggravated Assault",
-    "count": 163
+    "count": 164
   },
   {
     "agency": "San Francisco",
@@ -294,7 +294,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Burglary",
-    "count": 224
+    "count": 228
   },
   {
     "agency": "San Francisco",
@@ -303,7 +303,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 992
+    "count": 1014
   },
   {
     "agency": "San Francisco",
@@ -312,7 +312,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Motor Vehicle Theft",
-    "count": 194
+    "count": 195
   },
   {
     "agency": "San Francisco",
@@ -330,7 +330,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Rape",
-    "count": 5
+    "count": 9
   },
   {
     "agency": "San Francisco",
@@ -339,7 +339,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Robbery",
-    "count": 76
+    "count": 99
   },
   {
     "agency": "San Francisco",
@@ -348,7 +348,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Aggravated Assault",
-    "count": 85
+    "count": 120
   },
   {
     "agency": "San Francisco",
@@ -357,7 +357,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Burglary",
-    "count": 103
+    "count": 152
   },
   {
     "agency": "San Francisco",
@@ -366,7 +366,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Theft",
-    "count": 561
+    "count": 773
   },
   {
     "agency": "San Francisco",
@@ -375,6 +375,6 @@
     "year": 2026,
     "month": 12,
     "offense": "Motor Vehicle Theft",
-    "count": 113
+    "count": 148
   }
 ]
