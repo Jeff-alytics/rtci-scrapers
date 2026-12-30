@@ -5622,7 +5622,7 @@
     "year": 2026,
     "month": 5,
     "offense": "Theft",
-    "count": 50
+    "count": 51
   },
   {
     "agency": "Minnetonka",
@@ -5649,7 +5649,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Motor Vehicle Theft",
-    "count": 4
+    "count": 5
   },
   {
     "agency": "Minnetonka",
@@ -5667,7 +5667,7 @@
     "year": 2026,
     "month": 6,
     "offense": "Theft",
-    "count": 52
+    "count": 55
   },
   {
     "agency": "Minnetonka",
@@ -5694,7 +5694,7 @@
     "year": 2026,
     "month": 7,
     "offense": "Theft",
-    "count": 31
+    "count": 32
   },
   {
     "agency": "Minnetonka",
@@ -5820,7 +5820,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 56
+    "count": 58
   },
   {
     "agency": "Minnetonka",
@@ -5838,7 +5838,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Burglary",
-    "count": 5
+    "count": 6
   },
   {
     "agency": "Minnetonka",
@@ -6630,7 +6630,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Burglary",
-    "count": 15
+    "count": 16
   },
   {
     "agency": "Rochester",
@@ -6729,7 +6729,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 60
+    "count": 61
   },
   {
     "agency": "St. Cloud",
@@ -7620,7 +7620,7 @@
     "year": 2026,
     "month": 9,
     "offense": "Theft",
-    "count": 567
+    "count": 568
   },
   {
     "agency": "St. Paul",
@@ -7710,7 +7710,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Motor Vehicle Theft",
-    "count": 61
+    "count": 60
   },
   {
     "agency": "St. Paul",
