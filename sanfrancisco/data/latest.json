@@ -4,69 +4,6 @@
     "state": "CA",
     "type": "City",
     "year": 2026,
-    "month": 7,
-    "offense": "Murder",
-    "count": 3
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Rape",
-    "count": 19
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Robbery",
-    "count": 114
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Aggravated Assault",
-    "count": 182
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Burglary",
-    "count": 278
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Theft",
-    "count": 1206
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
-    "month": 7,
-    "offense": "Motor Vehicle Theft",
-    "count": 223
-  },
-  {
-    "agency": "San Francisco",
-    "state": "CA",
-    "type": "City",
-    "year": 2026,
     "month": 8,
     "offense": "Murder",
     "count": 1
@@ -240,7 +177,7 @@
     "year": 2026,
     "month": 10,
     "offense": "Theft",
-    "count": 1274
+    "count": 1272
   },
   {
     "agency": "San Francisco",
@@ -303,7 +240,7 @@
     "year": 2026,
     "month": 11,
     "offense": "Theft",
-    "count": 1012
+    "count": 1014
   },
   {
     "agency": "San Francisco",
@@ -357,7 +294,7 @@
     "year": 2026,
     "month": 12,
     "offense": "Burglary",
-    "count": 154
+    "count": 152
   },
   {
     "agency": "San Francisco",
@@ -376,5 +313,68 @@
     "month": 12,
     "offense": "Motor Vehicle Theft",
     "count": 148
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Murder",
+    "count": 0
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Rape",
+    "count": 0
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Robbery",
+    "count": 6
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Aggravated Assault",
+    "count": 6
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Burglary",
+    "count": 2
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Theft",
+    "count": 15
+  },
+  {
+    "agency": "San Francisco",
+    "state": "CA",
+    "type": "City",
+    "year": 2027,
+    "month": 1,
+    "offense": "Motor Vehicle Theft",
+    "count": 1
   }
 ]
